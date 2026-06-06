@@ -1,16 +1,42 @@
+'use client'
 import Image from "next/image";
+import { useEffect, useState } from "react";
+
+const pictures = ["/building.jpeg", "/office.jpg", "/forex.png" , "/jet.jpg" ];
+
+
 
 export default function Home() {
+
+ 
+ const [count, setCount] = useState(0);
+
+   useEffect(() => {
+    const interval = setInterval(() => {
+      console.log(pictures.length);
+
+      setCount((prev) => (prev + 1) % pictures.length);
+    }, 6000);
+
+    return () => clearInterval(interval); // cleanup
+  }, []);
+
   return (
     <div className="relative min-h-screen overflow-hidden">
-      {/* Background Image */}
-      <Image
-        src="/building.jpeg"
+      
+
+      {/* Background Image 
+        */}
+            <Image
+        src={pictures[count]}
         alt="Background"
         fill
         priority
-        className="object-cover -z-10"
-      />
+        className="object-cover -z-10" 
+      /> 
+ 
+  
+      
 
       
       <div className="absolute inset-0 bg-black/40 -z-10" />
@@ -69,6 +95,7 @@ export default function Home() {
           </div>
         
       </nav>
+
     </div>
   );
 }
