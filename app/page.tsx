@@ -17,8 +17,8 @@ export default function Home() {
 
       
       <nav className="fixed top-0 left-0 w-full z-50">
-        <div className="mx-auto max-w-7xl px-8 py-5">
-          <div className="flex items-center justify-between rounded-2xl border border-white/10 bg-white/5 backdrop-blur-xl px-8 py-4 shadow-2xl">
+        
+          <div className="flex items-center justify-around border-white/10 bg-white/5 backdrop-blur-xl px-8 py-4 shadow-2xl" style={{ width: "100vw" }}>
 
             {/* Logo */}
             <h1 className="text-3xl font-light tracking-[0.3em] text-white">
@@ -31,30 +31,43 @@ export default function Home() {
                 href="#about"
                 className="text-white/80 hover:text-white transition duration-300"
               >
-                About
+                WHO WE ARE
               </a>
 
               <a
                 href="#projects"
                 className="text-white/80 hover:text-white transition duration-300"
               >
-                Projects
+                WHAT WE DO
               </a>
 
               <a
                 href="#contact"
                 className="text-white/80 hover:text-white transition duration-300"
               >
-                Contact
+                MEDIA
+              </a>
+
+              <a
+                href="#contact"
+                className="text-white/80 hover:text-white transition duration-300"
+              >
+                CAREERS
+              </a>
+              <a
+                href="#contact"
+                className="text-white/80 hover:text-white transition duration-300"
+              >
+                CONTACT
               </a>
             </div>
 
             
-            <button className="rounded-full bg-white px-6 py-2 text-black font-medium hover:scale-105 transition duration-300">
+            <button className="rounded-md bg-white px-6 py-2 text-black font-medium hover:bg-gold  transition duration-300">
               Let's Talk
             </button>
           </div>
-        </div>
+        
       </nav>
     </div>
   );
