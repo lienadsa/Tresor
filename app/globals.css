@@ -55,3 +55,18 @@ body {
 font-weight: 600
 
 }
+
+.headline {
+
+font-family: "PT Serif", system-ui;
+font-size: 80px;
+font-style: normal;
+font-variant-caps: normal;
+font-variant-east-asian: normal;
+font-variant-ligatures: normal;
+font-variant-numeric: normal;
+font-weight: 500
+
+}
+
+
